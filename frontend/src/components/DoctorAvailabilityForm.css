@@ -1,0 +1,24 @@
+.availability-form-container {
+  background-color: var(--color-card);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 32px;
+  width: 100%;
+  max-width: 480px;
+  height: fit-content;
+}
+
+.availability-form-container h2 {
+  margin: 0 0 4px 0;
+}
+
+.form-subtitle {
+  color: var(--color-text-muted);
+  font-size: 13.5px;
+  margin-bottom: 24px;
+}
+
+.availability-form .btn-primary {
+  width: 100%;
+  margin-top: 8px;
+}
